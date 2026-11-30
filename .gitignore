@@ -1,5 +1,10 @@
-node_modules/
+# environment variables
+.env
+.env.local
 *.log
+
+# build
+node_modules/
 dist/
 coverage/
 branch_structure.json
