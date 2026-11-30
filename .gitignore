@@ -1,6 +1,4 @@
 # environment variables
-.env
-.env.local
 *.log
 
 # build
